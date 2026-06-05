@@ -14,7 +14,7 @@ gem "simple_form", "~> 5.4"
 gem "devise", "~> 5.0"
 
 gem "tzinfo-data", platforms: %i[ windows jruby ]
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 
 gem "solid_cache"
 gem "solid_queue"
